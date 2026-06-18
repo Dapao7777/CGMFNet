@@ -4,6 +4,9 @@ result/
 *.pth
 *.npy
 
+# 数据集（不上传）
+data/*.mat
+
 # 缓存
 data/cache/
 __pycache__/
